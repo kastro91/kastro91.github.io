@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Portfolio</title>
+  <!-- Tailwind CSS CDN for instant styling -->
+  <script src="https://tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans antialiased selection:bg-teal-500 selection:text-white">
+
+  <!-- Main Container -->
+  <div class="max-w-3xl mx-auto px-6 py-16 md:py-24">
+
+    <!-- Header Section -->
+    <header class="mb-16 animate-fade-in">
+      <h1 class="text-4xl font-extrabold tracking-tight text-white mb-3 md:text-5xl">
+        Full-Stack Product Developer
+      </h1>
+      <p class="text-lg text-gray-400 max-w-xl leading-relaxed">
+        Building resilient backends in <span class="text-teal-400 font-medium">Ruby on Rails</span> paired with fluid, highly interactive <span class="text-teal-400 font-medium">React</span> user interfaces. Focused on product ownership and exceptional UI/UX.
+      </p>
+      
+      <!-- Quick Contact Badges -->
+      <div class="flex flex-wrap gap-3 mt-6">
+        <a href="mailto:your-email@example.com" class="px-4 py-2 bg-gray-800 hover:bg-gray-700 text-sm font-medium text-gray-200 rounded-lg transition-colors border border-gray-700 shadow-sm">
+          📧 Email Me
+        </a>
+        <a href="https://github.com" target="_blank" class="px-4 py-2 bg-gray-800 hover:bg-gray-700 text-sm font-medium text-gray-200 rounded-lg transition-colors border border-gray-700 shadow-sm">
+          💻 GitHub Profile
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="px-4 py-2 bg-gray-800 hover:bg-gray-700 text-sm font-medium text-gray-200 rounded-lg transition-colors border border-gray-700 shadow-sm">
+          👔 LinkedIn
+        </a>
+      </div>
+    </header>
+
+    <!-- Divider -->
+    <hr class="border-gray-800 mb-16">
+
+    <!-- Mindset & Approach (Directly aligns with their cultural questions) -->
+    <section class="mb-16">
+      <h2 class="text-xs font-semibold tracking-widest text-teal-400 uppercase mb-4">
+        Mindset & Approach
+      </h2>
+      <p class="text-gray-300 leading-relaxed">
+        I approach software from a product-first perspective rather than a task checklist. I thrive in environments characterized by technical ambiguity, prioritizing rapid modular iterations, explicit asynchronous communication, and constructive team candor. Operating from Nigeria, I align 100% with UK working hours.
+      </p>
+    </section>
+
+    <!-- Selected Projects Section -->
+    <section class="mb-16">
+      <h2 class="text-xs font-semibold tracking-widest text-teal-400 uppercase mb-8">
+        Selected Production Work
+      </h2>
+
+      <!-- Project 1 -->
+      <div class="mb-12 bg-gray-800/40 p-6 rounded-xl border border-gray-800/80 hover:border-gray-700/80 transition-all shadow-sm">
+        <div class="flex justify-between items-start mb-2">
+          <h3 class="text-xl font-bold text-white tracking-tight">Full-Stack Analytics Application</h3>
+          <span class="text-xs font-semibold bg-teal-500/10 text-teal-400 px-2.5 py-1 rounded-full border border-teal-500/20">Rails + React</span>
+        </div>
+        <p class="text-gray-400 text-sm leading-relaxed mb-4">
+          Engineered an end-to-end management portal featuring heavy nested data relationships. Refactored SQL schemas utilizing ActiveRecord eager-loading to completely eliminate N+1 bottlenecks. Implemented strict frontend rendering controls via memoization to keep complex data tables highly responsive.
+        </p>
+        <div class="flex gap-4 text-xs font-semibold text-teal-400">
+          <a href="#" class="hover:underline hover:text-teal-300 transition-colors">📄 View Live Application &rarr;</a>
+          <a href="#" class="hover:underline hover:text-teal-300 transition-colors">📂 Source Code</a>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="bg-gray-800/40 p-6 rounded-xl border border-gray-800/80 hover:border-gray-700/80 transition-all shadow-sm">
+        <div class="flex justify-between items-start mb-2">
+          <h3 class="text-xl font-bold text-white tracking-tight">Optimistic Caching Mobile Interface</h3>
+          <span class="text-xs font-semibold bg-teal-500/10 text-teal-400 px-2.5 py-1 rounded-full border border-teal-500/20">React Native</span>
+        </div>
+        <p class="text-gray-400 text-sm leading-relaxed mb-4">
+          Designed and deployed a cross-platform mobile app client optimized explicitly for unstable internet connections. Built an offline-first data sync architecture using persistent client-side storage, queueing asynchronous user actions and resolving conflict drops once API connectivity returned.
+        </p>
+        <div class="flex gap-4 text-xs font-semibold text-teal-400">
+          <a href="#" class="hover:underline hover:text-teal-300 transition-colors">📂 Source Code &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pt-8 border-t border-gray-800 text-center md:text-left">
+      <p class="text-xs text-gray-500">
+        &copy; 2026 Developer Portfolio. Built explicitly with clean semantic code and responsive UI/UX architecture.
+      </p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
